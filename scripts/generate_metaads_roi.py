@@ -39,6 +39,17 @@ SOURCES = {
         "voomp_product": "Terapêutica Medicamentosa em Odontopediatria",
         "voomp_sheet": "lt",
     },
+    "anestesia": {
+        "name": "Anestesia",
+        "short": "Anestesia",
+        "color": "#f97316",
+        "note": "Campanhas LT Dentistas identificadas com [Anestesia]",
+        "sheet_id": "1AxPKOdZEDm16o3_QB-oOIod-G38iLNI5RFnXp4TLFN0",
+        "has_header": True,
+        "category": "anestesia",
+        "voomp_product": "Anestesia Local em Odontopediatria",
+        "voomp_sheet": "lt",
+    },
     "planilha": {
         "name": "Planilha",
         "short": "Planilha",
